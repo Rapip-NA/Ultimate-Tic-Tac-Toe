@@ -1,4 +1,4 @@
-<div class="relative">
+<div class="relative" wire:poll.1s="handleGameMoved">
 
     {{-- ================================================================
          GAME OVER OVERLAY: Muncul ketika game selesai
