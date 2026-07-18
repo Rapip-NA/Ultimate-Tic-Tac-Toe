@@ -1,4 +1,4 @@
-<div>
+<div wire:poll.2s="refreshRoom">
     {{-- Waiting Room --}}
     <div class="flex flex-col items-center py-10 sm:py-16">
 

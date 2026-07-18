@@ -5,7 +5,6 @@ namespace App\Livewire\Room;
 use App\Models\Player;
 use App\Models\Room;
 use App\Services\GameService;
-use Livewire\Attributes\Poll;
 use Livewire\Component;
 
 class WaitingRoom extends Component
@@ -46,7 +45,6 @@ class WaitingRoom extends Component
      * - Cek apakah player kedua sudah bergabung
      * - Cek apakah host sudah memulai game (untuk redirect player kedua)
      */
-    #[Poll(2000)]
     public function refreshRoom(): void
     {
         // Refresh data room dari database
