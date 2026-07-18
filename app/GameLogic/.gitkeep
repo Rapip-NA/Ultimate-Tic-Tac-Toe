@@ -1,0 +1,13 @@
+<?php
+
+/**
+ * GameLogic Directory
+ *
+ * Direktori ini dipersiapkan untuk menampung seluruh logika permainan
+ * Ultimate Tic-Tac-Toe pada fase pengembangan berikutnya.
+ *
+ * Rencana isi direktori:
+ * - BoardState.php    : Representasi dan manipulasi state papan 9x9
+ * - MoveValidator.php : Validasi langkah pemain sesuai aturan Ultimate TTT
+ * - WinChecker.php    : Pengecekan kondisi menang per sub-board dan papan utama
+ */

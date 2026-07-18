@@ -1,0 +1,65 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    /* Font utama: Inter dari Google Fonts */
+    --font-inter: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ============================================================
+   Custom utilities
+============================================================ */
+@layer utilities {
+    .font-inter {
+        font-family: var(--font-inter);
+    }
+}
+
+/* ============================================================
+   Custom keyframe animations
+============================================================ */
+
+/* Board dimenangkan: simbol muncul dengan efek bouncy pop */
+@keyframes board-win {
+    0%   { transform: scale(0.3) rotate(-10deg); opacity: 0; }
+    60%  { transform: scale(1.15) rotate(3deg);  opacity: 1; }
+    80%  { transform: scale(0.95) rotate(-1deg); }
+    100% { transform: scale(1) rotate(0deg);      opacity: 1; }
+}
+
+.animate-board-win {
+    animation: board-win 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Popup game-over muncul */
+@keyframes popup-in {
+    0%   { transform: scale(0.85) translateY(12px); opacity: 0; }
+    100% { transform: scale(1)    translateY(0);    opacity: 1; }
+}
+
+.animate-popup-in {
+    animation: popup-in 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Toast slide-in dari bawah-kanan */
+@keyframes toast-in {
+    0%   { transform: translateY(16px); opacity: 0; }
+    100% { transform: translateY(0);    opacity: 1; }
+}
+
+.animate-toast-in {
+    animation: toast-in 0.25s ease-out forwards;
+}
+
+/* Pulse giliran: border berkilap */
+@keyframes turn-pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0); }
+    50%       { box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2); }
+}
+
+.animate-turn-pulse {
+    animation: turn-pulse 2s ease-in-out infinite;
+}
